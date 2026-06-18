@@ -58,5 +58,5 @@ SmartHome Simulator
 
 ## Author
 
-Mohamad Rami Alkhateb
+Mohamad Rami Alkhateb ,
 Computer Engineering Student
